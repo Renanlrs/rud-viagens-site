@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs><clipPath id="c"><circle cx="200" cy="200" r="121"/></clipPath>
+<path id="t" d="M52 200a148 148 0 0 1 296 0"/><path id="b" d="M34 200a166 166 0 0 0 332 0"/></defs>
+<circle cx="200" cy="200" r="197" fill="#f36c21"/><circle cx="200" cy="200" r="187" fill="#fff4df"/>
+<circle cx="200" cy="200" r="129" fill="#f36c21"/>
+<g clip-path="url(#c)"><path fill="#ffc27a" d="M70 70h260v260H70z"/>
+<path fill="#2f7d4a" d="M58 250 148 118l92 132z"/><path fill="#fff" d="m148 118 29 42-15 11-14-13-15 14-14-11z"/>
+<path fill="#0f4157" d="M60 236q24-16 48 0t48 0 48 0 48 0 48 0 48 0v110H60z"/>
+<path fill="none" stroke="#fff4df" stroke-width="7" d="M60 262q24-16 48 0t48 0 48 0 48 0 48 0 48 0M60 290q24-16 48 0t48 0 48 0 48 0 48 0 48 0"/>
+<path fill="#f36c21" stroke="#fff4df" stroke-width="7" paint-order="stroke" d="M182 306V178h56c31 0 49 16 49 42 0 19-10 32-27 38l31 48h-38l-26-43h-12v43zm33-70h20c12 0 18-6 18-15s-6-15-18-15h-20z"/>
+<path fill="#f36c21" transform="translate(236 128) rotate(38) scale(1.35)" d="M0-27c4 0 5 5 5 9v11l25 15v7L5 8v13l8 6v5L0 28l-13 4v-5l8-6V8l-25 7V8L-5-7v-11c0-4 1-9 5-9z"/></g>
+<g fill="#0f4157" font-family="Archivo,Arial Black,Arial,sans-serif" font-weight="900" text-anchor="middle">
+<text font-size="43" letter-spacing="2"><textPath href="#t" startOffset="50%">RUD VIAGENS</textPath></text>
+<text font-size="25" letter-spacing="1.2"><textPath href="#b" startOffset="50%">ECOTURISMO E AVENTURA</textPath></text></g>
+<path fill="#f36c21" d="m42 222 4 9 9 4-9 4-4 9-4-9-9-4 9-4zM358 222l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/>
+</svg>
